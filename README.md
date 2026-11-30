@@ -2,6 +2,8 @@
 
 An end-to-end deep learning system and interactive **Streamlit** dashboard for identifying **102 crop pest species** from the **IP102** dataset, featuring **ResNet50** and **MobileNetV3-Large** classifiers with real-time **Grad-CAM** visual explainability.
 
+🚀 **Live Demo:** [https://agricultural-pest-identification.streamlit.app/](https://agricultural-pest-identification.streamlit.app/)
+
 ---
 
 ## ✨ Features
